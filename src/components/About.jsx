@@ -20,7 +20,7 @@ export default function About() {
             hover:scale-105 transition duration-300
             drop-shadow-[0_0_15px_rgba(239,68,68,0.2)]
           "
-          src="/assets/Me.jpg"
+          src={`${import.meta.env.BASE_URL}assets/Me.jpg`}
           alt="About Me"
         />
       </motion.div>

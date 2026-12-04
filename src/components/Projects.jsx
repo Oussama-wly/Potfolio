@@ -7,28 +7,28 @@ const projects = [
     id: 1,
     title: "AI Study Assistant (RAG)",
     description: "A study assistant that lets you query PDF courses through retrieval-augmented generation. Built with Python, LangChain, Groq API, ChromaDB and HuggingFace embeddings. In progress: source citations, quiz generation, summaries and multilingual support.",
-    image: "/assets/project-rag.svg",
+    image: `${import.meta.env.BASE_URL}assets/project-rag.svg`,
     link: "https://github.com/Oussama-wly"
   },
   {
     id: 2,
     title: "Algeria Pathfinding Simulator",
     description: "Freelance project, delivered to 4 satisfied clients. Finds routes between Algerian cities and visualizes A*, Dijkstra and BFS. Built with Unity and C#.",
-    image: "/assets/project-pathfinding.svg",
+    image: `${import.meta.env.BASE_URL}assets/project-pathfinding.svg`,
     link: "https://github.com/Oussama-wly"
   },
   {
     id: 3,
     title: "Unsupervised Explorer",
     description: "Web app for unsupervised data exploration with three modules: PCA, association rules (Apriori) and anomaly detection (Isolation Forest). Built with Python, Streamlit and scikit-learn.",
-    image: "/assets/project-explorer.svg",
+    image: `${import.meta.env.BASE_URL}assets/project-explorer.svg`,
     link: "https://github.com/Oussama-wly"
   },
   {
     id: 4,
     title: "World Cup IA (Machine Learning)",
     description: "A machine-learning project built around World Cup data.",
-    image: "/assets/project-worldcup.svg",
+    image: `${import.meta.env.BASE_URL}assets/project-worldcup.svg`,
     link: "https://github.com/Oussama-wly"
   }
 ];
