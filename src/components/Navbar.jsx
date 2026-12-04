@@ -60,7 +60,7 @@ export default function Navbar() {
 
         {/* 🔥 BUTTON */}
         <motion.a
-          href="/cv.pdf"
+          href={`${import.meta.env.BASE_URL}cv.pdf`}
           target="_blank"
           className="hidden relative lg:inline-block px-4 py-2 font-medium group"
         >
@@ -107,7 +107,7 @@ export default function Navbar() {
               ))}
 
               <motion.a
-                href="/cv.pdf" target="_blank"
+                href={`${import.meta.env.BASE_URL}cv.pdf`} target="_blank"
                 className="relative inline-block px-4 py-2 font-semibold group"
               >
                 <span className="absolute inset-0 w-full h-full bg-red-600"></span>
