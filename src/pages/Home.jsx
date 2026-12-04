@@ -103,7 +103,7 @@ export default function Home() {
         >
           <img
             className="h-[350px] lg:h-[450px] w-auto mx-auto"
-            src="/assets/img1.png"
+            src={`${import.meta.env.BASE_URL}assets/img1.png`}
             alt="Hero"
           />
         </motion.div>
